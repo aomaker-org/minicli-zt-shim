@@ -1,0 +1,6 @@
+.zt-shim/
+*.aom
+*.ndjson
+.env*
+*.key
+.lake/
